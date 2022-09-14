@@ -62,6 +62,6 @@ DB는 총 3가지 모델로 구성되어있습니다.
    - UserModel : 통계기록 소유자 
 
 # Ⅱ. Resource 구성
-## PostMan document
+## 1. PostMan document
 - 아래 POSTMAN document에 실시간으로 정리하고 있습니다. 
 [PUE RESTAPI Document](https://documenter.getpostman.com/view/19121926/VUxSrQjX)
