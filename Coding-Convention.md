@@ -1,6 +1,6 @@
-# 기본 스타일
+# 파이썬 기본 스타일
 ### 들여쓰기
-- space와 tab을 섞어서 사용하지 않는다.
+- 탭을 사용하거나 탭과 스페이스를 섞어서 사용하지 마세요.
 - 2칸으로 통일한다.
 <br>
 <br>
@@ -289,4 +289,4 @@ FIX:: 리팩토링이 필요한 부분
 <br>
 
 # 출처
-[UI TOAST FE-GUIDE](https://ui.toast.com/fe-guide/ko) 
+[UI TOAST FE-GUIDE](https://yosseulsin-job.github.io/Google-Python-Style-Guide-kor/#s1.1) 
