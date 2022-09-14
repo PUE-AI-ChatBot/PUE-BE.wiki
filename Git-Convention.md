@@ -36,9 +36,12 @@
 7. 본문은 ```어떻게```보다 ```무엇을```, ```왜```에 맞춰 작성하기
 
 # Branch 네이밍 규칙
-
+### milestone branch
 - milestone 브랜치명 규칙은 아래와 같습니다.
  'branch name rule : milestone/{milestone name}'
+<br>
+<br>
 
+### epic/feature branch
 - epic / feature 브랜치명 규칙은 아래와 같습니다.
  'branch name rule : epic(feature)/{custom task ID}/{epic(feature) name}'
