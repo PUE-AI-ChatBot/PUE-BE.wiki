@@ -1,4 +1,4 @@
-## Conventional Commit Messages
+# Conventional Commit Messages
 ![image](https://user-images.githubusercontent.com/79739512/182026287-52d141fa-ec7d-44b3-8d0f-fc417a48d91d.png)
 
 
@@ -34,3 +34,11 @@
 5. 제목은 ```명령조```로 사용하기
 6. 본문은 영문 기준 72자마다 줄 바꾸기
 7. 본문은 ```어떻게```보다 ```무엇을```, ```왜```에 맞춰 작성하기
+
+# Branch 네이밍 규칙
+
+- milestone 브랜치명 규칙은 아래와 같습니다.
+ 'branch name rule : milestone/{milestone name}'
+
+- epic / feature 브랜치명 규칙은 아래와 같습니다.
+ 'branch name rule : epic(feature)/{custom task ID}/{epic(feature) name}'
