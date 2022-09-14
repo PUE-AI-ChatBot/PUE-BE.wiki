@@ -1,7 +1,7 @@
 # Ⅰ. DB 모델 구성
 DB는 총 3가지 모델로 구성되어있습니다.
 
-## 1. UserModel
+## UserModel
 - 사용자 개인정보 모델입니다.
 #### Columns
 - id(PK) : DB 식별 아이디
@@ -23,7 +23,7 @@ DB는 총 3가지 모델로 구성되어있습니다.
    - ChatModel : 채팅로그
    - StatisticModel : 통계로그
 
-## 2. ChatModel
+## ChatModel
 - 채팅로그 모델입니다.
 
 #### Columns
@@ -43,7 +43,7 @@ DB는 총 3가지 모델로 구성되어있습니다.
 - parent
    - UserModel : 채팅로그 소유자 
 
-## 3. StatisticModel
+## StatisticModel
 - 통계기록 모델입니다.
 #### Columns
 - id(PK) : DB 식별 아이디
@@ -62,6 +62,6 @@ DB는 총 3가지 모델로 구성되어있습니다.
    - UserModel : 통계기록 소유자 
 
 # Ⅱ. Resource 구성
-## 1. PostMan document
+## PostMan document
 - 아래 POSTMAN document에 실시간으로 정리하고 있습니다. 
 [PUE RESTAPI Document](https://documenter.getpostman.com/view/19121926/VUxSrQjX)
