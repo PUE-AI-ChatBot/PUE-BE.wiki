@@ -37,11 +37,11 @@
 
 # Branch 네이밍 규칙
 ### milestone branch
-- milestone 브랜치명 규칙은 아래와 같습니다.
+- milestone 브랜치명 규칙은 아래와 같습니다.   
  `branch name rule : milestone/{milestone name}`
 <br>
 <br>
 
 ### epic/feature branch
-- epic / feature 브랜치명 규칙은 아래와 같습니다.
+- epic / feature 브랜치명 규칙은 아래와 같습니다.   
  `branch name rule : epic(feature)/{custom task ID}/{epic(feature) name}`
