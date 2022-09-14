@@ -3,6 +3,7 @@
 - 탭을 사용하거나 탭과 스페이스를 섞어서 사용하지 마세요.
 - 코드를 작성할 때 4 칸 들여쓰기를 하세요.
 - 여러 원소를 나열할 때 후행 쉼표는 ], ), } 와 같이 컨테이너를 닫는 토큰이 마지막 원소와 같은 줄에 있지 않을 때만 권장됩니다.
+
 <br>
 <br>
 
@@ -12,6 +13,8 @@
 
 ![image](https://user-images.githubusercontent.com/51030319/190066727-259c78ff-aa77-49cb-8754-57e60b5267b8.png)
 
+<br>
+<br>
 
 ### import 규칙
 - imports는 개별적인 라인에 두어야 합니다.
@@ -28,12 +31,72 @@ from typing import Mapping, Sequence
 // 부적절한 예
 import os, sys
 ```
+<br>
+<br>
+
+### 코드 길이
+* 최대 줄 길이는 80자 입니다.  
+   * 예외
+      * 긴 import 구문
+      * URLs, 경로이름, 또는 주석의 긴 플래그
+      * 경로이름이나 URLs와 같은 공백을 포함하지 않는 긴 모듈수준 문자상수는 여러 줄에 나누어 기록하기 불편할 경우
+      * Pylint 비활성화 주석문 (e.g.: # pylint: disable=invalid-name)
+
+* 3개 이상의 컨텍스트 매니저를 요구하는 with 구문을 제외하고 백슬래쉬(\) 를 이용한 문장연장을 사용하지 마세요.
+
+* Python의 [소/중/대 괄호 내부의 묵시적 라인결합](http://docs.python.org/reference/lexical_analysis.html#implicit-line-joining)을 사용하세요.
+
+* 필요하다면, 구문 양쪽에 추가로 괄호를 더할 수 있습니다.
+```
+//올바른 예
+foo_bar(self, width, height, color='black', design=None, x='foo',
+emphasis=None, highlight=0)
+
+    if (width == 0 and height == 0 and
+        color == 'red' and emphasis == 'strong'):
+```
+* 만약 리터럴 문자열을 한 줄에 표현하기 어렵다면 아래와 같이 괄호를 이용하여 묵시적 라인결합을 사용하세요.
+
+```
+x = ('This will build a very long long '
+    'long long long long long long string')
+```
+
+* 주석의 경우 긴 URLs 들은 한줄에 표현하세요.
+
+```
+//올바른 예
+# See details at
+# http://www.example.com/us/developer/documentation/api/content/v2.0/csv_file_name_extension_full_specification.html
+
+//부적절한 예
+# See details at
+# http://www.example.com/us/developer/documentation/api/content/\
+# v2.0/csv_file_name_extension_full_specification.html
+```
+
+* 3줄 이상이 필요한 with 구문을 정의할 때는 백슬래쉬(\) 를 이용한 문장연장이 허용됩니다. 2줄인 경우 네스티드 with를 사용하세요
+```
+//올바른 예
+
+    with very_long_first_expression_function() as spam, \
+        very_long_second_expression_function() as beans, \
+        third_thing() as eggs:
+        place_order(eggs, beans, spam, beans)
+
+//부적절한 예
+
+with VeryLongFirstExpressionFunction() as spam, \
+        VeryLongSecondExpressionFunction() as beans:
+    PlaceOrder(beans, spam)
 
 
+//올바른 예
 
-</body>
-</html>
-
+with very_long_first_expression_function() as spam:
+    with very_long_second_expression_function() as beans:
+        place_order(beans, spam)
+```
 # Model
 ### 웹 표준 및 접근성
 - [W3C](https://validator.w3.org/), [validator](https://validator.w3.org/)를 통과할 수 있도록 웹 표준에 맞게 작성한다.
