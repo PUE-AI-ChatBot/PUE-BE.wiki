@@ -289,4 +289,4 @@ FIX:: 리팩토링이 필요한 부분
 <br>
 
 # 출처
-[UI TOAST FE-GUIDE](https://yosseulsin-job.github.io/Google-Python-Style-Guide-kor/#s1.1) 
+[구글 Python 스타일 가이드 - 한국어 번역](https://yosseulsin-job.github.io/Google-Python-Style-Guide-kor/)
