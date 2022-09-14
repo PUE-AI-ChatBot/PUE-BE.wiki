@@ -7,13 +7,27 @@
 <br>
 
 ### 명명규칙
-- 함수나 변수명, 파일명, 패키지명은 기본적으로 lower_snake_case 를 사용한다. 
-- 예외적으로 클래스명은 CapCamel 을 사용하며, 클래스/글로벌 상수는 CAP_WITH_UNDER을 사용한다. (아래 표 참조)
+- 함수나 변수명, 파일명, 패키지명은 기본적으로 lower_snake_case 를 사용합니다. 
+- 예외적으로 클래스명은 CapCamel 을 사용하며, 클래스/글로벌 상수는 CAP_WITH_UNDER을 사용합니다. (아래 표 참조)
 
-![image](https://user-images.githubusercontent.com/51030319/190066198-411dc619-81a5-4512-b14b-07c54fb2962b.png)
+![image](https://user-images.githubusercontent.com/51030319/190066727-259c78ff-aa77-49cb-8754-57e60b5267b8.png)
+
+
+### import 규칙
+- imports는 개별적인 라인에 두어야 합니다.
+[typing imports에 대한 예외가 있습니다.](https://yosseulsin-job.github.io/Google-Python-Style-Guide-kor/#s3.19.12-imports).
 
 
 
+```
+// 올바른 예
+import os
+import sys
+from typing import Mapping, Sequence
+
+// 부적절한 예
+import os, sys
+```
 
 
 
