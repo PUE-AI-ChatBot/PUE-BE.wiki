@@ -5,7 +5,7 @@
 <br>
 <br>
 
-# HTML
+# Model
 ### 웹 표준 및 접근성
 - [W3C](https://validator.w3.org/), [validator](https://validator.w3.org/)를 통과할 수 있도록 웹 표준에 맞게 작성한다.
 - 시맨틱 태그 사용 및 접근성을 고려하도록 노력한다.
@@ -35,7 +35,7 @@
 <br>
 <br>
 
-# JavaScript
+# Resource
 ### 명명 규칙
 
 - 일반적인 변수, 함수: **camelCase**
