@@ -1,7 +1,7 @@
 # 1. DB 모델 구성
 DB는 총 3가지 모델로 구성되어있습니다.
 
-## UserModel
+## (1) UserModel
 - 사용자 개인정보 모델입니다.
 ### Columns
 - id(PK) : DB 식별 아이디
@@ -24,7 +24,7 @@ DB는 총 3가지 모델로 구성되어있습니다.
    - StatisticModel : 통계로그
 
 
-## ChatModel
+## (2) ChatModel
 - 채팅로그 모델입니다.
 ### Columns
 - id(PK) : DB 식별 아이디
