@@ -16,3 +16,6 @@ Issues is opened to the team for review and testing. Code complete, pending feed
 
 ## Done
 Issues were tested and ready to be deployed to production.
+
+## ClickUP
+We are managing project with [Click-UP](https://app.clickup.com/31197262/v/s/55191426).
